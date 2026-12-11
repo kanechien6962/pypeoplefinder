@@ -26,7 +26,6 @@ pyinstaller ^
     --noconsole ^
     --icon=resources/finder_256x256.ico ^
     --add-data "resources/finder_256x256.ico;resources" ^
-    --add-data "resources/contacts.json.enc;resources" ^
     --name PeopleFinder ^
     --hidden-import=win32com ^
     --hidden-import=win32com.client ^
